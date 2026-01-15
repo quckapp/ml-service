@@ -92,7 +92,7 @@ async def lifespan(app: FastAPI):
 # Create FastAPI app
 app = FastAPI(
     title="ML Service",
-    description="Machine Learning service with Azure Databricks integration for QuikChat",
+    description="Machine Learning service with Azure Databricks integration for QuckApp",
     version="1.0.0",
     lifespan=lifespan,
 )
